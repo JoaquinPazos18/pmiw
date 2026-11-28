@@ -1,0 +1,166 @@
+html {
+    scroll-behavior: smooth;
+}
+
+.fondo {
+  background-image: url("img/water.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+nav a {
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  width: 110px;
+  text-align: center;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.integrantes {
+  margin-top: 40px;
+}
+
+.contenedor-integrantes {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    gap: 30px;
+}
+
+.info-integrantes {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+}
+
+.info-integrantes img {
+  width: 150px;
+  height: auto;
+}
+.joaquin {
+  flex-direction: row;
+}
+
+.info-juego {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+.info-juego img {
+  width: 300px;
+  height: auto;
+}
+
+.boton-jugar {
+  width: 120px;
+  padding: 12px 20px;
+  font-size: 18px;
+}
+.texto-juego {
+  text-align: center;
+}
+
+.volver-arriba {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 180px;
+  height: 45px;
+  margin: 30px auto;
+  text-align: center;
+}
+.menu-toggle {
+  display: none;
+}
+
+.menu-links {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+
+/* cards */
+
+.contenedor-integrantes article,
+#seccion2 article,
+.proceso article {
+    background-color: rgba(10, 25, 45, 0.75);
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+}
+
+
+/* hover */
+
+.contenedor-integrantes article,
+#seccion2 article,
+.proceso article {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contenedor-integrantes article:hover,
+#seccion2 article:hover,
+.proceso article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+
+
+
+/*responsive*/
+@media (max-width: 768px) {
+  .navegacion {
+    justify-content: flex-end;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+
+  .menu-links {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .menu-links.active {
+    display: flex;
+  }
+  .info-integrantes,
+  .info-juego {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .info-integrantes img {
+    max-width: 150px;
+    width: 100%;
+  }
+
+  .info-juego img {
+    max-width: 300px;
+    width: 100%;
+  }
+}
